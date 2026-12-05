@@ -4,7 +4,9 @@
 
 ## Core implementation
 
-[Actual C++ excerpts](code/core-excerpts.cpp) · [Integration notes](code/README.md)
+[Complete standalone C++ BVH](code/bvh/README.md) · [Measured UE code excerpts](code/core-excerpts.cpp) · [Integration notes](code/README.md)
+
+The standalone implementation covers tree construction, paired-view queries, conservative fallbacks and scene order. Build and run the example with a C++17 compiler.
 
 - **Cache geometry:** reuse an immutable render-thread snapshot until invalidated.
 - **Prune groups:** median-split BVH rejects off-screen nodes instead of scanning every decal.

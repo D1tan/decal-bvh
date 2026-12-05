@@ -2,6 +2,8 @@
 
 [Actual C++ excerpts](core-excerpts.cpp) · [Source locations and hashes](source-map.json)
 
+The [standalone C++17 implementation](bvh/README.md) covers the complete BVH build and query, with a runnable paired-view example. The source excerpts below show where the measured UE implementation matches that design.
+
 These are selected lines from the UE implementation associated with the measured Renderer, rather than the webpage's pseudocode. Separate source regions are marked explicitly; the file is for code review and depends on its original Renderer context.
 
 | Region | Optimization |
