@@ -19,10 +19,10 @@ The frozen sources show scene generation, fixed camera sampling, metric validati
 
 ## Suggested work split
 
-| Member — fill in name | Main responsibilities | Estimated effort |
+| Member | Main responsibilities | Estimated effort |
 |---|---|---:|
-| A — __________ | BVH construction, snapshot integration, numerical correctness and source review | 50% |
-| B — __________ | Query traversal/fallbacks, demo scene, benchmarks and presentation | 50% |
+| A — Sizhe Han | BVH construction, snapshot integration, numerical correctness and source review | 50% |
+| B — Jianshu Hou | Query traversal/fallbacks, demo scene, benchmarks and presentation | 50% |
 
 [Detailed task list](WORK_SPLIT.md). This is a suggested allocation using relative effort estimates.
 
