@@ -15,4 +15,6 @@ The integration prepares a const snapshot before asynchronous work and captures 
 
 The source map records original file locations and hashes checked against the benchmark archive. This documents the existing implementation; the published measurements remain unchanged.
 
-The public C++ selection is 30 lines including attribution and annotations. Its purpose is discussion of the optimization under [Epic's Engine Code snippet provision, section 5(a)(ii)](https://www.unrealengine.com/eula/unreal). Copyright notices are retained.
+The Engine-code excerpt file is 30 lines including attribution and annotations. Its purpose is discussion of the optimization under [Epic's Engine Code snippet provision, section 5(a)(ii)](https://www.unrealengine.com/eula/unreal). Copyright notices are retained.
+
+Selected project-authored scene and measurement sources are indexed in [project/](../project/README.md).

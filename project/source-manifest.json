@@ -1,0 +1,62 @@
+{
+  "origin": "Frozen source snapshot associated with the 2026-11-26 scalability measurements",
+  "scope": "Project-authored UE demo and measurement tooling; existing Engine excerpts are separate.",
+  "files": [
+    {
+      "file": "scene/S04DemoScene.h",
+      "archived_file": "frozen/S04DemoScene.h",
+      "sha256_original_bytes": "af39e12c1fe8c96138145b8061d40e1e9b984f27e118b0b1186b628142bfaf94",
+      "sha256_lf": "7bdd0286f40759ed9b6c097e831bb221b4bf4d791d3e55652aa75294d9ebb0ed",
+      "matches_measurement_snapshot": true
+    },
+    {
+      "file": "scene/S04DemoScene.cpp",
+      "archived_file": "frozen/S04DemoScene.cpp",
+      "sha256_original_bytes": "3762e79d6027bf4d5de981f7f27086678beb7938fa1f54b5e826e714e2ef5088",
+      "sha256_lf": "ee78bbd4e738ac4a639afc1dea85fcb7b2dadafea34adef4760201cef8f6f205",
+      "matches_measurement_snapshot": true
+    },
+    {
+      "file": "scene/S04DecalScaleScene.cpp",
+      "archived_file": "frozen/S04DecalScaleScene.cpp",
+      "sha256_original_bytes": "5392ea71b1594b3a555da6097d224b7a7291972d94410b84687f4aa078aa8f0a",
+      "sha256_lf": "5392ea71b1594b3a555da6097d224b7a7291972d94410b84687f4aa078aa8f0a",
+      "matches_measurement_snapshot": true
+    },
+    {
+      "file": "scene/S04DemoPresentation.cpp",
+      "archived_file": "frozen/S04DemoPresentation.cpp",
+      "sha256_original_bytes": "3496be0995ce41e3648ba37f8a70a889ee333d0b42cc03d3cb51400cc71a948a",
+      "sha256_lf": "3496be0995ce41e3648ba37f8a70a889ee333d0b42cc03d3cb51400cc71a948a",
+      "matches_measurement_snapshot": true
+    },
+    {
+      "file": "scripts/analyze.py",
+      "archived_file": "frozen/analyze.py",
+      "sha256_original_bytes": "e46c934537a51168da1a96cef00078679bf0291b4a7ecd8bc10545f97c94cfa7",
+      "sha256_lf": "e46c934537a51168da1a96cef00078679bf0291b4a7ecd8bc10545f97c94cfa7",
+      "matches_measurement_snapshot": true
+    },
+    {
+      "file": "scripts/scalability.py",
+      "archived_file": "frozen/scalability.py",
+      "sha256_original_bytes": "a9b1ec1220468505caa4ee6a1debd9d803385696831330ebb00eac8a630801a3",
+      "sha256_lf": "a9b1ec1220468505caa4ee6a1debd9d803385696831330ebb00eac8a630801a3",
+      "matches_measurement_snapshot": true
+    },
+    {
+      "file": "scripts/run.ps1",
+      "archived_file": "frozen/run.ps1",
+      "sha256_original_bytes": "b61c49ee27e643a3b8464ebd502485c786cc41917ebf4aa4777134277d691047",
+      "sha256_lf": "b61c49ee27e643a3b8464ebd502485c786cc41917ebf4aa4777134277d691047",
+      "matches_measurement_snapshot": true
+    },
+    {
+      "file": "scripts/plot_scalability.py",
+      "archived_file": "frozen/plot_scalability.py",
+      "sha256_original_bytes": "97bc4ecc9db91addb0c24cdaf43aa1ad325503ce40f08e5c92290b409a9f0827",
+      "sha256_lf": "97bc4ecc9db91addb0c24cdaf43aa1ad325503ce40f08e5c92290b409a9f0827",
+      "matches_measurement_snapshot": true
+    }
+  ]
+}

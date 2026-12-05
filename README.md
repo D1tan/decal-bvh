@@ -11,6 +11,21 @@
 - **Preserve results:** restore scene order, then keep UE's original filters and stage sorting.
 - **Handle difficult cases:** retain conservative candidates and fall back when indexing is unsuitable.
 
+## Project source
+
+[Scene and measurement code](project/README.md) · [Verify published statistics](project/summarize.py)
+
+The frozen sources show scene generation, fixed camera sampling, metric validation and repeatable scalability analysis.
+
+## Suggested work split
+
+| Member — fill in name | Main responsibilities | Estimated effort |
+|---|---|---:|
+| A — __________ | BVH construction, snapshot integration, numerical correctness and source review | 50% |
+| B — __________ | Query traversal/fallbacks, demo scene, benchmarks and presentation | 50% |
+
+[Detailed task list](WORK_SPLIT.md). This is a suggested allocation using relative effort estimates.
+
 ## Camera and scene
 
 <a href="assets/placement-overview.png"><img src="assets/placement-overview.png" width="380" alt="Native UE scene overview"></a> <a href="assets/placement.svg"><img src="assets/placement.svg" width="380" alt="Benchmark camera position and viewing direction"></a>
@@ -59,4 +74,4 @@ python -m http.server 8000
 
 Open [localhost:8000](http://localhost:8000). The static showcase has no build step or external dependencies; charts open at full size when clicked.
 
-This repository hosts presentation assets and benchmark summaries. Measurements were captured in a local Unreal Engine Development Editor.
+This repository hosts the presentation, project-authored source snapshots and benchmark summaries. Measurements were captured in a local Unreal Engine Development Editor.
